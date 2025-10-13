@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" alt="logo">
+      <h2>TechStore</h2>
+    </div>
+    <div class="cart">
+      <button id="view-cart">🛒 Cart <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <section class="product-section">
+    <h2>Shop Our Products</h2>
+
+    <div class="filter-bar">
+      <button class="filter active" data-category="all">All</button>
+      <button class="filter" data-category="electronics">Electronics</button>
+      <button class="filter" data-category="accessories">Accessories</button>
+      <button class="filter" data-category="home">Home</button>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+</body>
+</html>
